@@ -14,7 +14,11 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
+    - name: Install packages
+      run: |
+        sudo apt-get update
+        sudo apt-get install -y apt-utils
     - name: Generate package index
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

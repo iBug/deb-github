@@ -1,0 +1,102 @@
+Package: code-server
+Version: 4.150.0
+Architecture: arm64
+Maintainer: Asher <asher@coder.com>
+Installed-Size: 589886
+Filename: ./pool/main/coder/code-server/v4.150.0/code-server_4.150.0_arm64.deb
+Size: 228387748
+MD5sum: 10a5d1887a7fd885d8af5fa8158585e0
+SHA1: 765462b648d1dc9da1aa90b0f23965c6812b1533
+SHA256: cec37d3f1fbc69df31d69bf9a2da7fe77dcf1baff0ccf40cc555812d2c4f7540
+Section: devel
+Priority: optional
+Homepage: https://github.com/coder/code-server
+Description: Run VS Code in the browser.
+Vendor: Coder
+
+Package: git-delta
+Version: 0.23.0
+Architecture: arm64
+Maintainer: Dan Davison <dandavison7@gmail.com>
+Conflicts: delta-musl
+Filename: ./pool/main/dandavison/delta/0.23.0/git-delta_0.23.0_arm64.deb
+Size: 3871244
+MD5sum: d03743ffe24cd8b2465fffeea0ba8011
+SHA1: c26dc8f11743dc2041d8905270f1d5ed597cff29
+SHA256: 6db982b99bbd726260944dc7b1905213eb3ceb8909e6d05447d5f4220297b82b
+Section: utils
+Priority: optional
+Description: Syntax highlighter for git
+ Delta provides language syntax-highlighting, within-line insertion/deletion
+ detection, and restructured diff output for git on the command line.
+
+Package: pandoc
+Version: 3.14-1
+Architecture: arm64
+Maintainer: John MacFarlane <jgm@berkeley.edu>
+Installed-Size: 177532
+Depends: libc6 (>= 2.13), libgmp10, zlib1g (>= 1:1.1.4)
+Suggests: texlive-latex-recommended, texlive-xetex,
+ texlive-fonts-recommended
+Replaces: pandoc-data
+Filename: ./pool/main/jgm/pandoc/3.14/pandoc-3.14-1-arm64.deb
+Size: 38646082
+MD5sum: 5907fd3470c944c6f9654b25edc023de
+SHA1: ef52b8a6a1da87a4b303e9ff862b173d362c5948
+SHA256: 3e8e676a641ff752284d474951fe7a7f4a08c04cb3915fe0b20049c1be27f6c4
+Section: text
+Priority: optional
+Description: general markup converter
+  Pandoc is a Haskell library for converting from one markup format
+  to another, and a command-line tool that uses this library. The
+  formats it can handle include light markup formats (many variants
+  of Markdown, reStructuredText, AsciiDoc, Org-mode, Muse, Textile,
+  txt2tags), HTML formats (HTML 4 and 5), ebook formats (EPUB v2
+  and v3, FB2), Documentation formats (GNU TexInfo, Haddock),
+  Roff formats (man, ms), TeX formats (LaTeX, ConTeXt), XML
+  formats (DocBook 4 and 5, JATS, TEI Simple, OpenDocument),
+  outline formats (OPML), bibliography formats (BibTeX, BibLaTeX,
+  CSL JSON, CSL YAML, RIS), word processor formats (Docx, RTF,
+  ODT), interactive notebook formats (Jupyter notebook
+  ipynb), page layout formats (InDesign ICML), wiki markup
+  formats (MediaWiki, DokuWiki, TikiWiki, TWiki, Vimwiki,
+  XWiki, ZimWiki, Jira wiki, Creole), slide show formats
+  (LaTeX Beamer, PowerPoint, Slidy, reveal.js, Slideous, S5,
+  DZSlides), data formats (CSV and TSV tables), and PDF (via
+  external programs such as pdflatex or wkhtmltopdf).
+
+Package: q
+Version: 0.19.12
+Architecture: arm64
+Maintainer: Nate Sales <nate@natesales.net>
+Installed-Size: 9984
+Filename: ./pool/main/natesales/q/v0.19.12/q_0.19.12_linux_arm64.deb
+Size: 3942262
+MD5sum: 606eead51d5bac7716f21d6e499ca32c
+SHA1: 3c7175d321b3ea09f5459f947c9cdf34ec0e563c
+SHA256: 34ada9cbe9c6ba88248fe37918a15a46f2996b60e16d62777f5acad7c3613e84
+Section: utils
+Priority: extra
+Homepage: https://natesales.net/
+Description: A tiny CLI DNS client library with support for UDP, TCP, DoT, DoH, and DoQ.
+License: GNU GPL-3.0
+
+Package: rclone
+Version: 1.76.1
+Architecture: arm64
+Maintainer: Nick Craig-Wood <nick@craig-wood.com>
+Installed-Size: 85900
+Provides: rclone
+Filename: ./pool/main/rclone/rclone/v1.76.1/rclone-v1.76.1-linux-arm64.deb
+Size: 29362710
+MD5sum: 2c1378a2d2174c0336dcb17fbc61d7bc
+SHA1: f77c43b6bf504e683a52c3ddb8ff554c950aa505
+SHA256: 9265560cfed1f2aad3f1db645cc807df1d635e7d0db276343f1f5d3dd94b9163
+Section: default
+Priority: extra
+Homepage: https://rclone.org
+Description: Rclone - "rsync for cloud storage"
+ is a command-line program to sync files and directories to and
+ from most cloud providers. It can also mount, tree, ncdu and lots
+ of other useful things.
+

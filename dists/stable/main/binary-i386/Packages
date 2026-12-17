@@ -1,14 +1,14 @@
 Package: git-delta
-Version: 0.23.0
+Version: 0.24.0
 Architecture: i386
 Maintainer: Dan Davison <dandavison7@gmail.com>
 Depends: lib32gcc-s1 (>= 4.2), libc6-i386 (>= 2.34)
 Conflicts: delta-musl
-Filename: ./pool/main/dandavison/delta/0.23.0/git-delta_0.23.0_i386.deb
-Size: 4745560
-MD5sum: 05c3307ddfad351ba79f86bcbaced133
-SHA1: 3817d1f4cefbd26e83c7932403923cffd1d59815
-SHA256: 6e591aadaaf6f5e45a0019868d5aef26a3a15a2200741a97bea7137b5ad02c43
+Filename: ./pool/main/dandavison/delta/0.24.0/git-delta_0.24.0_i386.deb
+Size: 6994036
+MD5sum: 1ad485f8dee61b18e7322c9d508baff4
+SHA1: f8969ca39c40d55a06da931499a6d92e289dab5b
+SHA256: 844940f52b4526e1be25f1bbfe947b4f69a200811c9d1c36c036c5a508826484
 Section: utils
 Priority: optional
 Description: Syntax highlighter for git

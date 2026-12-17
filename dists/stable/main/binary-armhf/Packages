@@ -1,13 +1,13 @@
 Package: git-delta
-Version: 0.23.0
+Version: 0.24.0
 Architecture: armhf
 Maintainer: Dan Davison <dandavison7@gmail.com>
 Conflicts: delta-musl
-Filename: ./pool/main/dandavison/delta/0.23.0/git-delta_0.23.0_armhf.deb
-Size: 3855204
-MD5sum: 5039465c7b02da7929d9cefa2a7033d8
-SHA1: 7c2cbde27bc1ba835d72a89c93efe57aa5481f40
-SHA256: 0f5b290ba66c8a18e1ed5c2445946fdeed95db62a2c7b71226b43e3fb9223129
+Filename: ./pool/main/dandavison/delta/0.24.0/git-delta_0.24.0_armhf.deb
+Size: 5520292
+MD5sum: 77ad0b556292299843c2872161d6b206
+SHA1: 821dc286297e4bc175e0d8fa403e2fb00efd8550
+SHA256: 2ec2428c6a4bb5c449ae62dbee2bd8bcea070c2e3316ac52cc6030e478a8308b
 Section: utils
 Priority: optional
 Description: Syntax highlighter for git

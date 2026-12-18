@@ -1,13 +1,13 @@
 Package: code-server
-Version: 4.150.0
+Version: 4.151.0
 Architecture: arm64
 Maintainer: Asher <asher@coder.com>
-Installed-Size: 589886
-Filename: ./pool/main/coder/code-server/v4.150.0/code-server_4.150.0_arm64.deb
-Size: 228387748
-MD5sum: 10a5d1887a7fd885d8af5fa8158585e0
-SHA1: 765462b648d1dc9da1aa90b0f23965c6812b1533
-SHA256: cec37d3f1fbc69df31d69bf9a2da7fe77dcf1baff0ccf40cc555812d2c4f7540
+Installed-Size: 592770
+Filename: ./pool/main/coder/code-server/v4.151.0/code-server_4.151.0_arm64.deb
+Size: 230584648
+MD5sum: 536e93e605c01e0435c36bc526e4010e
+SHA1: 05010c063781c77607104444a6f70a990399c30d
+SHA256: a7bfacea27dd6540399102df2f4e82197090e933081212d1187b170a809466f2
 Section: devel
 Priority: optional
 Homepage: https://github.com/coder/code-server
@@ -31,19 +31,19 @@ Description: Syntax highlighter for git
  detection, and restructured diff output for git on the command line.
 
 Package: pandoc
-Version: 3.14-1
+Version: 3.15-1
 Architecture: arm64
 Maintainer: John MacFarlane <jgm@berkeley.edu>
-Installed-Size: 177532
+Installed-Size: 184324
 Depends: libc6 (>= 2.13), libgmp10, zlib1g (>= 1:1.1.4)
 Suggests: texlive-latex-recommended, texlive-xetex,
  texlive-fonts-recommended
 Replaces: pandoc-data
-Filename: ./pool/main/jgm/pandoc/3.14/pandoc-3.14-1-arm64.deb
-Size: 38646082
-MD5sum: 5907fd3470c944c6f9654b25edc023de
-SHA1: ef52b8a6a1da87a4b303e9ff862b173d362c5948
-SHA256: 3e8e676a641ff752284d474951fe7a7f4a08c04cb3915fe0b20049c1be27f6c4
+Filename: ./pool/main/jgm/pandoc/3.15/pandoc-3.15-1-arm64.deb
+Size: 41081900
+MD5sum: 75bfe86351bc0d1b3020a12bf881b943
+SHA1: a1b550216998be51d704c41ba6d1f1eeaf0eeec3
+SHA256: 78dd618967876d37e7afea776b0bf074a866751b28be55c44216c3fbae6f1794
 Section: text
 Priority: optional
 Description: general markup converter

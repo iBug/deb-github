@@ -15,15 +15,15 @@ Description: Run VS Code in the browser.
 Vendor: Coder
 
 Package: git-delta
-Version: 0.24.0
+Version: 0.25.0
 Architecture: arm64
 Maintainer: Dan Davison <dandavison7@gmail.com>
 Conflicts: delta-musl
-Filename: ./pool/main/dandavison/delta/0.24.0/git-delta_0.24.0_arm64.deb
-Size: 5535668
-MD5sum: 6f15029ed3f8187534648f02a076fd7a
-SHA1: 484e940120d22888063603ed90fc50356fc65580
-SHA256: 9b7d59a9ef1863e643738bb52b3146cd8beada42a1c8d159b0490a51b08cec9a
+Filename: ./pool/main/dandavison/delta/0.25.0/git-delta_0.25.0_arm64.deb
+Size: 5536508
+MD5sum: 6f25675c75380ccd525f46009b385fbb
+SHA1: 7434fb769116b60f5b5ee466ae807cabc049e919
+SHA256: 62c4eecd3026ae44c4c70bdbd1307bff601602032e8f43475f0386dcb1450f2a
 Section: utils
 Priority: optional
 Description: Syntax highlighter for git

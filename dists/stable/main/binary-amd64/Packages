@@ -15,16 +15,16 @@ Description: Run VS Code in the browser.
 Vendor: Coder
 
 Package: git-delta
-Version: 0.25.0
+Version: 0.26.2
 Architecture: amd64
 Maintainer: Dan Davison <dandavison7@gmail.com>
-Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2), zlib1g (>= 1:1.1.4)
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2), zlib1g (>= 1:1.2.0)
 Conflicts: delta-musl
-Filename: ./pool/main/dandavison/delta/0.25.0/git-delta_0.25.0_amd64.deb
-Size: 6423068
-MD5sum: 3fa18f5668b756964e7e65fb0f8841d1
-SHA1: ce27ede6659b36de42b08a31b30067a7dcf731ee
-SHA256: a5933a60a5eb80b9683de843cb2042e3244763e1ab06cbed2944a51e6f8a242f
+Filename: ./pool/main/dandavison/delta/0.26.2/git-delta_0.26.2_amd64.deb
+Size: 6701264
+MD5sum: ced474755448dabcba7073917ea355c0
+SHA1: b107807577d3d4ad67d6589664764f2ca62737e5
+SHA256: caa46b2faed67de6308aa3ba5509c24d3ab97c09392a032f393065862d071449
 Section: utils
 Priority: optional
 Description: Syntax highlighter for git
@@ -32,15 +32,15 @@ Description: Syntax highlighter for git
  detection, and restructured diff output for git on the command line.
 
 Package: git-delta-musl
-Version: 0.25.0
+Version: 0.26.2
 Architecture: amd64
 Maintainer: Dan Davison <dandavison7@gmail.com>
 Conflicts: delta
-Filename: ./pool/main/dandavison/delta/0.25.0/git-delta-musl_0.25.0_amd64.deb
-Size: 6462772
-MD5sum: 8de42667b68cbe48dcecd1aaa81da5f1
-SHA1: 4d13ff22c4deb2e8fd3d3e85d4f4112485288c31
-SHA256: 4d98ced6b8f45747a6f25b5f080699bd6f48e0581dfd6ff7f4777f156a060a0d
+Filename: ./pool/main/dandavison/delta/0.26.2/git-delta-musl_0.26.2_amd64.deb
+Size: 6745500
+MD5sum: 6ccb338b6e6b0d45cbc343becc575d19
+SHA1: 5551ccc3d50c633d97f3013d70866a6edb2addad
+SHA256: 1abed372dff74177d71c0d8e2c2240df70ed7b77bd5c7af6bee6efc1e0a66292
 Section: utils
 Priority: optional
 Description: Syntax highlighter for git

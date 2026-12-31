@@ -15,15 +15,15 @@ Description: Run VS Code in the browser.
 Vendor: Coder
 
 Package: git-delta
-Version: 0.26.2
+Version: 0.26.3
 Architecture: arm64
 Maintainer: Dan Davison <dandavison7@gmail.com>
 Conflicts: delta-musl
-Filename: ./pool/main/dandavison/delta/0.26.2/git-delta_0.26.2_arm64.deb
-Size: 5804396
-MD5sum: 8f33a263ca7c1bfdc42e56d52e9accb9
-SHA1: d26f6f6b3e4a9a0ee327c15487c193fd284beb8a
-SHA256: c9e01bac425cbb845477f4922df84b50c6a84193643b6e06ca8b920668986c05
+Filename: ./pool/main/dandavison/delta/0.26.3/git-delta_0.26.3_arm64.deb
+Size: 5806432
+MD5sum: 78513224d34fb735c86f04828f1ec596
+SHA1: e26e6e385002c7881d8626e2840e67b18047bc30
+SHA256: 16391a309f4981241f7101d98dd52aad370ed8d50f6a6932f530c0ad59d686c3
 Section: utils
 Priority: optional
 Description: Syntax highlighter for git
@@ -80,23 +80,4 @@ Priority: extra
 Homepage: https://natesales.net/
 Description: A tiny CLI DNS client library with support for UDP, TCP, DoT, DoH, and DoQ.
 License: GNU GPL-3.0
-
-Package: rclone
-Version: 1.76.1
-Architecture: arm64
-Maintainer: Nick Craig-Wood <nick@craig-wood.com>
-Installed-Size: 85900
-Provides: rclone
-Filename: ./pool/main/rclone/rclone/v1.76.1/rclone-v1.76.1-linux-arm64.deb
-Size: 29362710
-MD5sum: 2c1378a2d2174c0336dcb17fbc61d7bc
-SHA1: f77c43b6bf504e683a52c3ddb8ff554c950aa505
-SHA256: 9265560cfed1f2aad3f1db645cc807df1d635e7d0db276343f1f5d3dd94b9163
-Section: default
-Priority: extra
-Homepage: https://rclone.org
-Description: Rclone - "rsync for cloud storage"
- is a command-line program to sync files and directories to and
- from most cloud providers. It can also mount, tree, ncdu and lots
- of other useful things.
 

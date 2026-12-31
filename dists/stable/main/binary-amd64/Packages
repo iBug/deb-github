@@ -15,16 +15,16 @@ Description: Run VS Code in the browser.
 Vendor: Coder
 
 Package: git-delta
-Version: 0.26.2
+Version: 0.26.3
 Architecture: amd64
 Maintainer: Dan Davison <dandavison7@gmail.com>
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2), zlib1g (>= 1:1.2.0)
 Conflicts: delta-musl
-Filename: ./pool/main/dandavison/delta/0.26.2/git-delta_0.26.2_amd64.deb
-Size: 6701264
-MD5sum: ced474755448dabcba7073917ea355c0
-SHA1: b107807577d3d4ad67d6589664764f2ca62737e5
-SHA256: caa46b2faed67de6308aa3ba5509c24d3ab97c09392a032f393065862d071449
+Filename: ./pool/main/dandavison/delta/0.26.3/git-delta_0.26.3_amd64.deb
+Size: 6710740
+MD5sum: 5ac06636e229699e483c1d0c9d44ca58
+SHA1: 1bf4c44cbc8b59348fdaf8af9c76929ef8711b7b
+SHA256: a1d5a7c08066a72134e7cfd2cecb71844340a712e0ddd559cbb95a4b11e47184
 Section: utils
 Priority: optional
 Description: Syntax highlighter for git
@@ -32,15 +32,15 @@ Description: Syntax highlighter for git
  detection, and restructured diff output for git on the command line.
 
 Package: git-delta-musl
-Version: 0.26.2
+Version: 0.26.3
 Architecture: amd64
 Maintainer: Dan Davison <dandavison7@gmail.com>
 Conflicts: delta
-Filename: ./pool/main/dandavison/delta/0.26.2/git-delta-musl_0.26.2_amd64.deb
-Size: 6745500
-MD5sum: 6ccb338b6e6b0d45cbc343becc575d19
-SHA1: 5551ccc3d50c633d97f3013d70866a6edb2addad
-SHA256: 1abed372dff74177d71c0d8e2c2240df70ed7b77bd5c7af6bee6efc1e0a66292
+Filename: ./pool/main/dandavison/delta/0.26.3/git-delta-musl_0.26.3_amd64.deb
+Size: 6748076
+MD5sum: 103ccfcbd46501515445972adb73a007
+SHA1: 6ed36fd18a441e9524a79aa5c42ea15c3625db03
+SHA256: 7b19b6fa636be79ce68059b4b48865b702098441b2565703d6bf52599de97044
 Section: utils
 Priority: optional
 Description: Syntax highlighter for git
@@ -98,23 +98,4 @@ Priority: extra
 Homepage: https://natesales.net/
 Description: A tiny CLI DNS client library with support for UDP, TCP, DoT, DoH, and DoQ.
 License: GNU GPL-3.0
-
-Package: rclone
-Version: 1.76.1
-Architecture: amd64
-Maintainer: Nick Craig-Wood <nick@craig-wood.com>
-Installed-Size: 93076
-Provides: rclone
-Filename: ./pool/main/rclone/rclone/v1.76.1/rclone-v1.76.1-linux-amd64.deb
-Size: 32225940
-MD5sum: 15db7e2d8eb1e7e4958265e487f038b3
-SHA1: 5d8db2c564911fe94477b7cc9e18e5795db4c9fe
-SHA256: 4518e2fe43af85d241153f03e85e0fc16f52d89c07425fc500cfa23b8b59d108
-Section: default
-Priority: extra
-Homepage: https://rclone.org
-Description: Rclone - "rsync for cloud storage"
- is a command-line program to sync files and directories to and
- from most cloud providers. It can also mount, tree, ncdu and lots
- of other useful things.
 

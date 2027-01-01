@@ -81,3 +81,22 @@ Homepage: https://natesales.net/
 Description: A tiny CLI DNS client library with support for UDP, TCP, DoT, DoH, and DoQ.
 License: GNU GPL-3.0
 
+Package: rclone
+Version: 1.76.1
+Architecture: arm64
+Maintainer: Nick Craig-Wood <nick@craig-wood.com>
+Installed-Size: 85900
+Provides: rclone
+Filename: ./pool/main/rclone/rclone/v1.76.1/rclone-v1.76.1-linux-arm64.deb
+Size: 29362710
+MD5sum: 2c1378a2d2174c0336dcb17fbc61d7bc
+SHA1: f77c43b6bf504e683a52c3ddb8ff554c950aa505
+SHA256: 9265560cfed1f2aad3f1db645cc807df1d635e7d0db276343f1f5d3dd94b9163
+Section: default
+Priority: extra
+Homepage: https://rclone.org
+Description: Rclone - "rsync for cloud storage"
+ is a command-line program to sync files and directories to and
+ from most cloud providers. It can also mount, tree, ncdu and lots
+ of other useful things.
+
